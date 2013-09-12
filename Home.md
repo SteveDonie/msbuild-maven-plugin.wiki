@@ -8,4 +8,4 @@ We are also planning to add support for:
 * Injecting Maven version information
 * Executing unit tests using [cxxtest](http://cxxtest.com/)
 
-Please see the Getting Started page to see some simple examples.
+Please see the [[Getting Started]] page to see some simple examples.
