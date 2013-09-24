@@ -6,7 +6,20 @@ We are using the 'Maven checks' style convention which is enforced using the che
 ## Unit testing
 TODO
 
+## Integration testing
+We are using the Maven Verifier plugin (maven-verifier) to support integration test.
+
 ## Working in Eclipse
 To work in Eclipse we recommend using the m2e plugin for Eclipse.
 After importing the pom.xml you will need to configure the Eclipse checkstyle plugin manually as follows:
 * TBC
+
+## Minimal setup for integration tests
+
+* Install Visual Studio 2010 Express (C++)
+* Update Visual Studio 2010 Express with Service Pack 1 (important to get MSBuild working)
+
+This should also install .NET Framework v4.0 so that you have C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe installed.
+
+* Install CppCheck v1.61
+* Install CxxTest v4.2.1
