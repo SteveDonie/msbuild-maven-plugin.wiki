@@ -24,6 +24,8 @@ After importing the pom.xml you will need to configure the Eclipse checkstyle pl
 
 This should also install .NET Framework v4.0 so that you have C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe installed.
 
+* Install the Windows SDK (for Windows 7 or Windows 8) to get the x64 compiler
+
 * Install CppCheck v1.61
 * Install CxxTest v4.2.1
 
