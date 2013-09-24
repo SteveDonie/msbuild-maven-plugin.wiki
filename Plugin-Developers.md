@@ -18,6 +18,9 @@ After importing the pom.xml you will need to configure the Eclipse checkstyle pl
 
 * Install Visual Studio 2010 Express (C++)
 * Update Visual Studio 2010 Express with Service Pack 1 (important to get MSBuild working)
+* If you get the error 'The imported project "C:\Microsoft.Cpp.Default.props" was not found.' edit the registry as follows:
+  * Go to HKLM\SOFTWARE\Microsoft\MSBuild\ToolsVersion\4.0
+  * Add the String value VCTargetsPath = $(MSBuildExtensionsPath32)\Microsoft.Cpp\v4.0\
 
 This should also install .NET Framework v4.0 so that you have C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe installed.
 
