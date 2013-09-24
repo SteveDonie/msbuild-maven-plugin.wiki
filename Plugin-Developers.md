@@ -23,3 +23,20 @@ This should also install .NET Framework v4.0 so that you have C:\Windows\Microso
 
 * Install CppCheck v1.61
 * Install CxxTest v4.2.1
+
+Create a profile in your settings.xml which is activated by the special property 'msbuild-plugin-tools'
+```xml
+        <profile>
+            <id>msbuild-plugin-tools</id>
+            <activation>
+                <activeByDefault>false</activeByDefault>
+                <property>
+                    <name>msbuild-plugin-tools</name>
+                </property>
+            </activation>
+            <properties>
+                <cppcheck.path>[path to]\Cppcheck\cppcheck.exe</cppcheck.path>
+                <cxxtest.home>[path to]\cxxtest-4.2.1</cxxtest.home>
+            </properties>
+        </profile>
+```
