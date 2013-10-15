@@ -17,14 +17,14 @@ After importing the pom.xml you will need to configure the Eclipse checkstyle pl
 ## Minimal setup for integration tests
 
 * Install Visual Studio 2010 Express (C++)
+* Install the Windows SDK (for Windows 7) to get the x64 compiler
+  * If you have already installed SP1 see http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=4422
 * Update Visual Studio 2010 Express with Service Pack 1 (important to get MSBuild working)
 * If you get the error 'The imported project "C:\Microsoft.Cpp.Default.props" was not found.' edit the registry as follows:
   * Go to HKLM\SOFTWARE\Microsoft\MSBuild\ToolsVersion\4.0
   * Add the String value VCTargetsPath = $(MSBuildExtensionsPath32)\Microsoft.Cpp\v4.0\
-
+* If x64 project fails to build see http://stackoverflow.com/questions/3599079/windowssdkdir-is-not-set-correctly-in-visual-studio-2010 for registry changes to use the 7.1 SDK.
 This should also install .NET Framework v4.0 so that you have C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe installed.
-
-* Install the Windows SDK (for Windows 7 or Windows 8) to get the x64 compiler
 
 * Install CppCheck v1.61
 * Install CxxTest v4.2.1
