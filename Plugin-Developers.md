@@ -24,7 +24,9 @@ After importing the pom.xml you will need to configure the Eclipse checkstyle pl
   * Go to HKLM\SOFTWARE\Microsoft\MSBuild\ToolsVersion\4.0
   * Add the String value VCTargetsPath = $(MSBuildExtensionsPath32)\Microsoft.Cpp\v4.0\
 * If x64 project fails to build see http://stackoverflow.com/questions/3599079/windowssdkdir-is-not-set-correctly-in-visual-studio-2010 for registry changes to use the 7.1 SDK.
-This should also install .NET Framework v4.0 so that you have C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe installed.
+* You may also need to set an environment variable as follows: set PlatformToolset=Windows7.1SDK
+
+These steps will also install .NET Framework v4.0 so that you have C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe installed.
 
 * Install CppCheck v1.61
 * Install CxxTest v4.2.1
